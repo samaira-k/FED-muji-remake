@@ -16,14 +16,12 @@ Nb. Door *open* toe te voegen aan een *details* element kun je deze standaard op
   <summary>uitwerken voor kick-off werkgroep</summary>
 
   ### Auteur:
-  Sanne 't Hooft (vervangen door jouw naam)
+  Samaira Kumar
 
   #### Je startniveau:
-  hier je startniveau (kies uit zwart, rood óf blauw)
-
+rood
   #### Je focus:
-  hier je focus (kies uit responsive óf surface plane)
- 
+Surface plane  
 </details>
 
 
@@ -36,7 +34,11 @@ Nb. Door *open* toe te voegen aan een *details* element kun je deze standaard op
   <summary>uitwerken voor kick-off werkgroep</summary>
 
   ### Je opdracht:
-  link naar de website die je gaat namaken óf de naam/omschrijving van je eigen ontwerp
+Ik ga de Stationary pagina en een detailpagina( PP Pen Case ) namaken van Muji
+Hierbij de links naar beide pagina's:
+Stationary: 
+PP Pen Case: https://www.muji.eu/products/pp-pen-case-l-184x64x25mm-16818?_gl=1*1h94ml9*_up*MQ..&gclid=CjwKCAjw_fnFBhB0EiwAH_MfZnIdpB-ZSQ50ewG0SP12kaYObW5ak4gJ_XFF9tiOLwMniOH7IWMzURoCPsgQAvD_BwE&gbraid=0AAAAA-Qna2To--AXs77js3axM58oljVzw
+
 
   #### Screenshot(s) van de eerste pagina (small screen): 
   hier de naam van de pagina  
